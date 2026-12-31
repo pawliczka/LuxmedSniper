@@ -116,3 +116,11 @@ data
 
 # luxmed sniper specific files
 cities.json
+luxmed_*.yaml
+!luxmed_sniper.yaml
+*.yml
+!docker-compose.yml
+notifications-*.db
+telegram-*.conf
+*.har
+.ruff_cache/
